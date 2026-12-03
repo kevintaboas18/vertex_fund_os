@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T08:34:53.293881+00:00",
+  "generado": "2026-12-03T13:10:50.213893+00:00",
   "sectores": {
     "XLK": {
       "pct": 16.7,
@@ -40,10 +40,11 @@
       "motivo": null
     },
     "XLC": {
-      "pct": 33.3,
+      "pct": 50.0,
       "n": 6,
       "encima": [
         "DIS",
+        "T",
         "VZ"
       ],
       "miembros": 10,
@@ -73,9 +74,11 @@
       "motivo": null
     },
     "XLE": {
-      "pct": 0.0,
+      "pct": 50.0,
       "n": 2,
-      "encima": [],
+      "encima": [
+        "CVX"
+      ],
       "miembros": 10,
       "motivo": null
     },
