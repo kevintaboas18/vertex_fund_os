@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T19:39:23.283337+00:00",
+  "generado": "2026-12-08T00:23:50.868089+00:00",
   "sectores": {
     "XLK": {
       "pct": 33.3,
@@ -21,20 +21,20 @@
       "motivo": null
     },
     "XLV": {
-      "pct": 25.0,
+      "pct": 50.0,
       "n": 4,
       "encima": [
-        "ABBV"
+        "ABBV",
+        "JNJ"
       ],
       "miembros": 12,
       "motivo": null
     },
     "XLY": {
-      "pct": 50.0,
+      "pct": 25.0,
       "n": 4,
       "encima": [
-        "SBUX",
-        "TSLA"
+        "SBUX"
       ],
       "miembros": 10,
       "motivo": null
