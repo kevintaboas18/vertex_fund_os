@@ -22,41 +22,41 @@
     {
       "ticker": "SPY",
       "nombre": "S&P 500",
-      "precio": 724.36,
-      "cambio_pct": 0.45,
-      "rsi": 43.7,
-      "sma200": 735.02,
-      "sma200_dist": -1.45,
+      "precio": 724.75,
+      "cambio_pct": 0.05,
+      "rsi": 43.9,
+      "sma200": 735.21,
+      "sma200_dist": -1.42,
       "cambios": {
-        "7D": -1.99,
-        "1M": -1.49,
-        "3M": -4.99,
-        "6M": -1.72,
-        "1A": 5.64
+        "7D": -1.91,
+        "1M": -3.71,
+        "3M": -4.37,
+        "6M": -0.09,
+        "1A": 6.01
       },
       "volumen": {
         "7D": {
-          "medio": 39602986,
-          "relativo": 0.8,
+          "medio": 41728305,
+          "relativo": 0.84,
           "respalda": false
         },
         "1M": {
-          "medio": 56825290,
+          "medio": 56579407,
           "relativo": 1.14,
           "respalda": false
         },
         "3M": {
-          "medio": 49490555,
-          "relativo": 0.99,
+          "medio": 49528289,
+          "relativo": 1.0,
           "respalda": false
         },
         "6M": {
-          "medio": 48811761,
+          "medio": 48690938,
           "relativo": 0.98,
           "respalda": false
         },
         "1A": {
-          "medio": 61453190,
+          "medio": 61413056,
           "relativo": 1.23,
           "respalda": true
         }
@@ -624,17 +624,17 @@
     {
       "ticker": "^VIX",
       "nombre": "Volatilidad (VIX)",
-      "precio": 21.83,
-      "cambio_pct": -6.15,
-      "rsi": 49.7,
-      "sma200": 18.86,
-      "sma200_dist": 15.73,
+      "precio": 20.73,
+      "cambio_pct": -5.04,
+      "rsi": 48.0,
+      "sma200": 18.87,
+      "sma200_dist": 9.86,
       "cambios": {
-        "7D": 13.34,
-        "1M": -14.86,
-        "3M": 32.62,
-        "6M": 9.86,
-        "1A": 41.66
+        "7D": 12.79,
+        "1M": 4.07,
+        "3M": 16.2,
+        "6M": -6.71,
+        "1A": 24.43
       },
       "volumen": {
         "7D": {
@@ -1079,5 +1079,5 @@
     }
   },
   "motivo": null,
-  "generado": "2026-12-08T22:16:29.381980+00:00"
+  "generado": "2026-12-10T01:21:19.010307+00:00"
 }
