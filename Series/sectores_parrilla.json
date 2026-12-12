@@ -22,42 +22,42 @@
     {
       "ticker": "SPY",
       "nombre": "S&P 500",
-      "precio": 703.5,
-      "cambio_pct": -2.93,
-      "rsi": 35.7,
-      "sma200": 735.26,
-      "sma200_dist": -4.32,
+      "precio": 705.29,
+      "cambio_pct": 0.25,
+      "rsi": 36.8,
+      "sma200": 735.34,
+      "sma200_dist": -4.09,
       "cambios": {
-        "7D": -4.83,
-        "1M": -6.19,
-        "3M": -7.95,
-        "6M": -4.64,
-        "1A": 3.0
+        "7D": -3.13,
+        "1M": -7.18,
+        "3M": -7.31,
+        "6M": -4.92,
+        "1A": 2.58
       },
       "volumen": {
         "7D": {
-          "medio": 48542197,
-          "relativo": 0.97,
+          "medio": 50133402,
+          "relativo": 1.0,
           "respalda": false
         },
         "1M": {
-          "medio": 58014665,
-          "relativo": 1.16,
+          "medio": 59104490,
+          "relativo": 1.18,
           "respalda": false
         },
         "3M": {
-          "medio": 49930294,
+          "medio": 50216721,
           "relativo": 1.0,
           "respalda": false
         },
         "6M": {
-          "medio": 48567989,
+          "medio": 48607337,
           "relativo": 0.97,
           "respalda": false
         },
         "1A": {
-          "medio": 61462774,
-          "relativo": 1.23,
+          "medio": 61368988,
+          "relativo": 1.22,
           "respalda": true
         }
       }
@@ -624,17 +624,17 @@
     {
       "ticker": "^VIX",
       "nombre": "Volatilidad (VIX)",
-      "precio": 26.23,
-      "cambio_pct": 26.53,
-      "rsi": 56.1,
-      "sma200": 18.91,
-      "sma200_dist": 38.7,
+      "precio": 23.25,
+      "cambio_pct": -11.36,
+      "rsi": 51.4,
+      "sma200": 18.93,
+      "sma200_dist": 22.79,
       "cambios": {
-        "7D": 42.09,
-        "1M": 34.79,
-        "3M": 65.59,
-        "6M": 34.93,
-        "1A": 54.93
+        "7D": 7.29,
+        "1M": 32.93,
+        "3M": 35.96,
+        "6M": 31.5,
+        "1A": 47.43
       },
       "volumen": {
         "7D": {
@@ -974,13 +974,12 @@
     }
   },
   "interna": {
-    "generado": "2026-12-10T01:21:19.010231+00:00",
+    "generado": "2026-12-11T04:14:45.125808+00:00",
     "sectores": {
       "XLK": {
-        "pct": 33.3,
+        "pct": 16.7,
         "n": 6,
         "encima": [
-          "AAPL",
           "CSCO"
         ],
         "miembros": 12,
@@ -1005,10 +1004,9 @@
         "motivo": null
       },
       "XLY": {
-        "pct": 50.0,
+        "pct": 25.0,
         "n": 4,
         "encima": [
-          "AMZN",
           "SBUX"
         ],
         "miembros": 10,
@@ -1035,12 +1033,11 @@
         "motivo": null
       },
       "XLP": {
-        "pct": 100.0,
+        "pct": 80.0,
         "n": 5,
         "encima": [
           "COST",
           "KO",
-          "PEP",
           "TGT",
           "WMT"
         ],
@@ -1078,5 +1075,5 @@
     }
   },
   "motivo": null,
-  "generado": "2026-12-11T04:14:45.126035+00:00"
+  "generado": "2026-12-12T04:01:01.237359+00:00"
 }
