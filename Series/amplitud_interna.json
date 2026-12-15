@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T04:14:45.125808+00:00",
+  "generado": "2026-12-15T08:23:19.058232+00:00",
   "sectores": {
     "XLK": {
       "pct": 16.7,
@@ -20,11 +20,9 @@
       "motivo": null
     },
     "XLV": {
-      "pct": 25.0,
+      "pct": 0.0,
       "n": 4,
-      "encima": [
-        "ABBV"
-      ],
+      "encima": [],
       "miembros": 12,
       "motivo": null
     },
@@ -38,10 +36,12 @@
       "motivo": null
     },
     "XLC": {
-      "pct": 33.3,
+      "pct": 66.7,
       "n": 6,
       "encima": [
         "DIS",
+        "META",
+        "T",
         "VZ"
       ],
       "miembros": 10,
@@ -58,13 +58,11 @@
       "motivo": null
     },
     "XLP": {
-      "pct": 80.0,
+      "pct": 40.0,
       "n": 5,
       "encima": [
-        "COST",
-        "KO",
-        "TGT",
-        "WMT"
+        "PEP",
+        "TGT"
       ],
       "miembros": 10,
       "motivo": null
