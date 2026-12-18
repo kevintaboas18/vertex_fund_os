@@ -1,10 +1,11 @@
 {
-  "generado": "2026-12-16T20:12:10.428084+00:00",
+  "generado": "2026-12-18T16:39:39.884311+00:00",
   "sectores": {
     "XLK": {
-      "pct": 16.7,
+      "pct": 33.3,
       "n": 6,
       "encima": [
+        "AMD",
         "CSCO"
       ],
       "miembros": 12,
@@ -27,36 +28,43 @@
       "motivo": null
     },
     "XLY": {
-      "pct": 0.0,
+      "pct": 75.0,
       "n": 4,
-      "encima": [],
+      "encima": [
+        "AMZN",
+        "SBUX",
+        "TSLA"
+      ],
       "miembros": 10,
       "motivo": null
     },
     "XLC": {
-      "pct": 50.0,
+      "pct": 66.7,
       "n": 6,
       "encima": [
         "DIS",
         "META",
+        "T",
         "VZ"
       ],
       "miembros": 10,
       "motivo": null
     },
     "XLI": {
-      "pct": 33.3,
+      "pct": 66.7,
       "n": 3,
       "encima": [
-        "GE"
+        "GE",
+        "LMT"
       ],
       "miembros": 10,
       "motivo": null
     },
     "XLP": {
-      "pct": 20.0,
+      "pct": 40.0,
       "n": 5,
       "encima": [
+        "PEP",
         "TGT"
       ],
       "miembros": 10,
