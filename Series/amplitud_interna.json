@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T16:39:39.884311+00:00",
+  "generado": "2026-12-21T20:07:08.179114+00:00",
   "sectores": {
     "XLK": {
       "pct": 33.3,
@@ -28,22 +28,22 @@
       "motivo": null
     },
     "XLY": {
-      "pct": 75.0,
+      "pct": 50.0,
       "n": 4,
       "encima": [
         "AMZN",
-        "SBUX",
         "TSLA"
       ],
       "miembros": 10,
       "motivo": null
     },
     "XLC": {
-      "pct": 66.7,
+      "pct": 83.3,
       "n": 6,
       "encima": [
         "DIS",
         "META",
+        "NFLX",
         "T",
         "VZ"
       ],
@@ -61,12 +61,9 @@
       "motivo": null
     },
     "XLP": {
-      "pct": 40.0,
+      "pct": 0.0,
       "n": 5,
-      "encima": [
-        "PEP",
-        "TGT"
-      ],
+      "encima": [],
       "miembros": 10,
       "motivo": null
     },
