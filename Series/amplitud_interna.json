@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T17:36:21.139386+00:00",
+  "generado": "2026-12-28T21:25:04.242323+00:00",
   "sectores": {
     "XLK": {
       "pct": 33.3,
@@ -64,11 +64,10 @@
       "motivo": null
     },
     "XLP": {
-      "pct": 40.0,
+      "pct": 20.0,
       "n": 5,
       "encima": [
-        "PEP",
-        "WMT"
+        "PEP"
       ],
       "miembros": 10,
       "motivo": null
