@@ -22,42 +22,42 @@
     {
       "ticker": "SPY",
       "nombre": "S&P 500",
-      "precio": 738.73,
-      "cambio_pct": -0.2,
-      "rsi": 55.9,
-      "sma200": 737.4,
-      "sma200_dist": 0.18,
+      "precio": 734.95,
+      "cambio_pct": -0.49,
+      "rsi": 54.0,
+      "sma200": 737.77,
+      "sma200_dist": -0.38,
       "cambios": {
-        "7D": 1.54,
-        "1M": 3.05,
-        "3M": -3.53,
-        "6M": -0.33,
-        "1A": 6.98
+        "7D": 0.53,
+        "1M": 0.97,
+        "3M": -3.77,
+        "6M": -1.52,
+        "1A": 6.53
       },
       "volumen": {
         "7D": {
-          "medio": 38416823,
-          "relativo": 0.74,
+          "medio": 31243902,
+          "relativo": 0.61,
           "respalda": false
         },
         "1M": {
-          "medio": 51521577,
-          "relativo": 1.0,
+          "medio": 50267392,
+          "relativo": 0.98,
           "respalda": false
         },
         "3M": {
-          "medio": 51477344,
+          "medio": 51115341,
           "relativo": 1.0,
           "respalda": false
         },
         "6M": {
-          "medio": 47934649,
+          "medio": 47605112,
           "relativo": 0.93,
           "respalda": false
         },
         "1A": {
-          "medio": 59998158,
-          "relativo": 1.16,
+          "medio": 59888995,
+          "relativo": 1.17,
           "respalda": false
         }
       }
@@ -624,17 +624,17 @@
     {
       "ticker": "^VIX",
       "nombre": "Volatilidad (VIX)",
-      "precio": 15.49,
-      "cambio_pct": 4.52,
-      "rsi": 40.3,
-      "sma200": 18.69,
-      "sma200_dist": -17.11,
+      "precio": 15.99,
+      "cambio_pct": 3.63,
+      "rsi": 41.3,
+      "sma200": 18.63,
+      "sma200_dist": -14.17,
       "cambios": {
-        "7D": -11.04,
-        "1M": -45.32,
-        "3M": -3.73,
-        "6M": -12.35,
-        "1A": 14.85
+        "7D": -6.53,
+        "1M": -33.26,
+        "3M": -0.94,
+        "6M": -3.4,
+        "1A": 16.84
       },
       "volumen": {
         "7D": {
@@ -974,7 +974,7 @@
     }
   },
   "interna": {
-    "generado": "2026-12-24T17:36:21.139386+00:00",
+    "generado": "2026-12-28T21:25:04.242323+00:00",
     "sectores": {
       "XLK": {
         "pct": 33.3,
@@ -1039,11 +1039,10 @@
         "motivo": null
       },
       "XLP": {
-        "pct": 40.0,
+        "pct": 20.0,
         "n": 5,
         "encima": [
-          "PEP",
-          "WMT"
+          "PEP"
         ],
         "miembros": 10,
         "motivo": null
@@ -1079,5 +1078,5 @@
     }
   },
   "motivo": null,
-  "generado": "2026-12-28T21:25:04.243285+00:00"
+  "generado": "2026-12-29T18:40:04.040780+00:00"
 }
