@@ -22,42 +22,42 @@
     {
       "ticker": "SPY",
       "nombre": "S&P 500",
-      "precio": 734.95,
-      "cambio_pct": -0.49,
-      "rsi": 54.0,
-      "sma200": 737.77,
-      "sma200_dist": -0.38,
+      "precio": 729.61,
+      "cambio_pct": -0.9,
+      "rsi": 50.8,
+      "sma200": 738.07,
+      "sma200_dist": -1.15,
       "cambios": {
-        "7D": 0.53,
-        "1M": 0.97,
-        "3M": -3.77,
-        "6M": -1.52,
-        "1A": 6.53
+        "7D": 0.12,
+        "1M": -0.45,
+        "3M": -4.33,
+        "6M": -2.17,
+        "1A": 6.07
       },
       "volumen": {
         "7D": {
-          "medio": 31243902,
-          "relativo": 0.61,
+          "medio": 36678050,
+          "relativo": 0.71,
           "respalda": false
         },
         "1M": {
-          "medio": 50267392,
-          "relativo": 0.98,
+          "medio": 50739612,
+          "relativo": 0.99,
           "respalda": false
         },
         "3M": {
-          "medio": 51115341,
+          "medio": 51238155,
           "relativo": 1.0,
           "respalda": false
         },
         "6M": {
-          "medio": 47605112,
+          "medio": 47785639,
           "relativo": 0.93,
           "respalda": false
         },
         "1A": {
-          "medio": 59888995,
-          "relativo": 1.17,
+          "medio": 59917915,
+          "relativo": 1.16,
           "respalda": false
         }
       }
@@ -624,17 +624,17 @@
     {
       "ticker": "^VIX",
       "nombre": "Volatilidad (VIX)",
-      "precio": 15.99,
-      "cambio_pct": 3.63,
-      "rsi": 41.3,
-      "sma200": 18.63,
-      "sma200_dist": -14.17,
+      "precio": 16.82,
+      "cambio_pct": 8.17,
+      "rsi": 43.6,
+      "sma200": 18.6,
+      "sma200_dist": -9.55,
       "cambios": {
-        "7D": -6.53,
-        "1M": -33.26,
-        "3M": -0.94,
-        "6M": -3.4,
-        "1A": 16.84
+        "7D": -3.05,
+        "1M": -23.41,
+        "3M": 2.94,
+        "6M": 1.39,
+        "1A": 18.45
       },
       "volumen": {
         "7D": {
@@ -1078,5 +1078,5 @@
     }
   },
   "motivo": null,
-  "generado": "2026-12-29T18:40:04.040780+00:00"
+  "generado": "2026-12-30T23:19:47.108851+00:00"
 }

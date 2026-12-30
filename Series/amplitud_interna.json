@@ -1,11 +1,10 @@
 {
-  "generado": "2026-12-28T21:25:04.242323+00:00",
+  "generado": "2026-12-30T23:19:47.108733+00:00",
   "sectores": {
     "XLK": {
-      "pct": 33.3,
+      "pct": 16.7,
       "n": 6,
       "encima": [
-        "AMD",
         "CSCO"
       ],
       "miembros": 12,
@@ -64,11 +63,9 @@
       "motivo": null
     },
     "XLP": {
-      "pct": 20.0,
+      "pct": 0.0,
       "n": 5,
-      "encima": [
-        "PEP"
-      ],
+      "encima": [],
       "miembros": 10,
       "motivo": null
     },
