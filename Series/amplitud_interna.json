@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T23:19:47.108733+00:00",
+  "generado": "2027-01-01T18:46:54.085051+00:00",
   "sectores": {
     "XLK": {
       "pct": 16.7,
@@ -29,11 +29,10 @@
       "motivo": null
     },
     "XLY": {
-      "pct": 75.0,
+      "pct": 50.0,
       "n": 4,
       "encima": [
         "AMZN",
-        "SBUX",
         "TSLA"
       ],
       "miembros": 10,
@@ -70,9 +69,11 @@
       "motivo": null
     },
     "XLE": {
-      "pct": 0.0,
+      "pct": 50.0,
       "n": 2,
-      "encima": [],
+      "encima": [
+        "CVX"
+      ],
       "miembros": 10,
       "motivo": null
     },

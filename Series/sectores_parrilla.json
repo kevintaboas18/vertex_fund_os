@@ -22,42 +22,42 @@
     {
       "ticker": "SPY",
       "nombre": "S&P 500",
-      "precio": 720.49,
-      "cambio_pct": -1.25,
-      "rsi": 45.9,
-      "sma200": 738.32,
-      "sma200_dist": -2.41,
+      "precio": 723.41,
+      "cambio_pct": -0.85,
+      "rsi": 47.5,
+      "sma200": 738.34,
+      "sma200_dist": -2.02,
       "cambios": {
-        "7D": -1.95,
-        "1M": -2.56,
-        "3M": -5.74,
-        "6M": -3.31,
-        "1A": 4.82
+        "7D": -1.5,
+        "1M": -2.12,
+        "3M": -5.31,
+        "6M": -2.87,
+        "1A": 5.3
       },
       "volumen": {
         "7D": {
-          "medio": 34483451,
-          "relativo": 0.67,
+          "medio": 42976549,
+          "relativo": 0.83,
           "respalda": false
         },
         "1M": {
-          "medio": 49837230,
-          "relativo": 0.97,
+          "medio": 51859397,
+          "relativo": 1.0,
           "respalda": false
         },
         "3M": {
-          "medio": 50848782,
+          "medio": 51522838,
           "relativo": 0.99,
           "respalda": false
         },
         "6M": {
-          "medio": 47513192,
-          "relativo": 0.93,
+          "medio": 47850220,
+          "relativo": 0.92,
           "respalda": false
         },
         "1A": {
-          "medio": 59822744,
-          "relativo": 1.17,
+          "medio": 59991258,
+          "relativo": 1.15,
           "respalda": false
         }
       }
@@ -624,17 +624,17 @@
     {
       "ticker": "^VIX",
       "nombre": "Volatilidad (VIX)",
-      "precio": 18.91,
-      "cambio_pct": 12.43,
-      "rsi": 48.6,
-      "sma200": 18.58,
-      "sma200_dist": 1.78,
+      "precio": 17.69,
+      "cambio_pct": 5.17,
+      "rsi": 45.7,
+      "sma200": 18.57,
+      "sma200_dist": -4.75,
       "cambios": {
-        "7D": 21.36,
-        "1M": -1.19,
-        "3M": 16.11,
-        "6M": 17.83,
-        "1A": 32.8
+        "7D": 12.82,
+        "1M": -8.15,
+        "3M": 7.93,
+        "6M": 9.54,
+        "1A": 23.45
       },
       "volumen": {
         "7D": {
@@ -1075,5 +1075,5 @@
     }
   },
   "motivo": null,
-  "generado": "2026-12-31T18:31:07.677412+00:00"
+  "generado": "2027-01-01T18:46:54.085241+00:00"
 }
